@@ -43,7 +43,7 @@ window.MathJax = {
   <td id="projectalign">
    <div id="projectname">GeoCalc<span id="projectnumber">&#160;1.0.0</span>
    </div>
-   <div id="projectbrief">2D Geometry Library &amp; Doxygen C++17 Reference</div>
+   <div id="projectbrief">Simple C++17 2D Geometry Calculator (Circle, Rectangle, Triangle)</div>
   </td>
  </tr>
  </tbody>
@@ -112,118 +112,35 @@ $(document).ready(function(){initNavTree('main_8cpp.html',''); initResizable(); 
 </div><!--header-->
 <div class="contents">
 
-<p>Main application (<code>geo_app</code>) demonstrating all features of the GeoCalc library.  
+<p>Entry point demonstrating perimeter and area calculation for Circle, Rectangle, and Triangle.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="collection_8h_source.html">geo/collection.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="core_8h_source.html">geo/core.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="circle_8h_source.html">geo/shapes/circle.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="rectangle_8h_source.html">geo/shapes/rectangle.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="triangle_8h_source.html">geo/shapes/triangle.h</a>&quot;</code><br />
-<code>#include &quot;<a class="el" href="utils_8h_source.html">geo/utils.h</a>&quot;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="circle_8h_source.html">circle.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="rectangle_8h_source.html">rectangle.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="triangle_8h_source.html">triangle.h</a>&quot;</code><br />
+<code>#include &lt;iomanip&gt;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
 <code>#include &lt;memory&gt;</code><br />
+<code>#include &lt;stdexcept&gt;</code><br />
 <code>#include &lt;vector&gt;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for main.cpp:</div>
 <div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="main_8cpp__incl.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
+<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="main_8cpp__incl.svg" width="100%" height="492"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
 </div>
 </div>
 <p><a href="main_8cpp_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
 Functions</h2></td></tr>
-<tr class="memitem:a09a13ec9b68ebf99eda74f6175d80721" id="r_a09a13ec9b68ebf99eda74f6175d80721"><td class="memItemLeft" align="right" valign="top">static bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a09a13ec9b68ebf99eda74f6175d80721">isLargeShape</a> (const <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> &amp;shape)</td></tr>
-<tr class="memdesc:a09a13ec9b68ebf99eda74f6175d80721"><td class="mdescLeft">&#160;</td><td class="mdescRight">Free-function predicate (used as a <a class="el" href="group__grp__utils.html#gac9f4abfea40b01ace8f9921aa82560c6">geo::utils::AreaPredicate</a> function pointer) filtering shapes with area &gt;= 22.  <br /></td></tr>
-<tr class="separator:a09a13ec9b68ebf99eda74f6175d80721"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a3bb7c5d4d57036117a975414c42d2480" id="r_a3bb7c5d4d57036117a975414c42d2480"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a3bb7c5d4d57036117a975414c42d2480">printShapeList</a> (const std::vector&lt; const <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> * &gt; &amp;shapes)</td></tr>
-<tr class="memdesc:a3bb7c5d4d57036117a975414c42d2480"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints perimeter, area, and bounding box details for a list of shapes.  <br /></td></tr>
-<tr class="separator:a3bb7c5d4d57036117a975414c42d2480"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a25a88a14c35d5313692a3e37f467689f" id="r_a25a88a14c35d5313692a3e37f467689f"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a25a88a14c35d5313692a3e37f467689f">printSpecificMetrics</a> (const <a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a> &amp;circle, const <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a> &amp;rect, const <a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a> &amp;triSides)</td></tr>
-<tr class="memdesc:a25a88a14c35d5313692a3e37f467689f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints shape-specific measurements (diameter, diagonal, and triangle altitudes).  <br /></td></tr>
-<tr class="separator:a25a88a14c35d5313692a3e37f467689f"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a15ff30ff153474867aada3c41d98f1bd" id="r_a15ff30ff153474867aada3c41d98f1bd"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a15ff30ff153474867aada3c41d98f1bd">printUnitsAndTraits</a> (<a class="el" href="group__grp__core.html#gaf0eecf871fd4be5765ad8abd8a6ad240">geo::Scalar</a> areaCm2)</td></tr>
-<tr class="memdesc:a15ff30ff153474867aada3c41d98f1bd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Demonstrates unit conversion, union usage, preprocessor macros, and template traits.  <br /></td></tr>
-<tr class="separator:a15ff30ff153474867aada3c41d98f1bd"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a9dc48ad1ce8025fba7c175580e02b59e" id="r_a9dc48ad1ce8025fba7c175580e02b59e"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a9dc48ad1ce8025fba7c175580e02b59e">printInspectionAndFilter</a> (const std::vector&lt; const <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> * &gt; &amp;shapes, const <a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a> &amp;circle, const <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a> &amp;rect)</td></tr>
-<tr class="memdesc:a9dc48ad1ce8025fba7c175580e02b59e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Demonstrates <code>friend class GeometryInspector</code> and function-pointer shape filtering.  <br /></td></tr>
-<tr class="separator:a9dc48ad1ce8025fba7c175580e02b59e"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a925afb5b2b8e823303fb452f8e87b14a" id="r_a925afb5b2b8e823303fb452f8e87b14a"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a925afb5b2b8e823303fb452f8e87b14a">printCollectionSummary</a> (const <a class="el" href="classgeo_1_1containers_1_1ShapeCollection.html">geo::containers::ShapeCollection</a>&lt; <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> &gt; &amp;collection)</td></tr>
-<tr class="memdesc:a925afb5b2b8e823303fb452f8e87b14a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Prints aggregate statistics and live instance counts for a <code>ShapeCollection</code>.  <br /></td></tr>
-<tr class="separator:a925afb5b2b8e823303fb452f8e87b14a"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:a00a0016fb6d486d4707b088df9082557" id="r_a00a0016fb6d486d4707b088df9082557"><td class="memItemLeft" align="right" valign="top">static void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#a00a0016fb6d486d4707b088df9082557">printExceptionDemo</a> ()</td></tr>
-<tr class="memdesc:a00a0016fb6d486d4707b088df9082557"><td class="mdescLeft">&#160;</td><td class="mdescRight">Demonstrates catching <code>InvalidGeometryException</code> on invalid triangle dimensions.  <br /></td></tr>
-<tr class="separator:a00a0016fb6d486d4707b088df9082557"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae66f6b31b5ad750f1fe042a706a4e3d4" id="r_ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4">main</a> ()</td></tr>
-<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Main entry point of the <code>geo_app</code> application.  <br /></td></tr>
+<tr class="memdesc:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="mdescLeft">&#160;</td><td class="mdescRight">Runs the 2D shape perimeter and area demonstration.  <br /></td></tr>
 <tr class="separator:ae66f6b31b5ad750f1fe042a706a4e3d4"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Main application (<code>geo_app</code>) demonstrating all features of the GeoCalc library. </p>
-<p>Creates circles, rectangles, squares, and triangles; computes perimeters, areas, and bounding boxes; converts units; inspects internal metadata via <code>GeometryInspector</code>; uses the <code>ShapeCollection</code> class template, the <code>sumAreas</code> variadic template, function-pointer filtering, and geometry exception handling. Also provides <code>//! [snippet]</code> blocks for Doxygen <code>@snippet</code>. </p><dl class="section author"><dt>Author</dt><dd>GeoCalc Team </dd></dl>
-<dl class="section date"><dt>Date</dt><dd>2026-12-23 </dd></dl>
-<dl class="section version"><dt>Version</dt><dd>1.0.0 </dd></dl>
-<dl class="section copyright"><dt>Copyright</dt><dd>MIT License </dd></dl>
+<div class="textblock"><p>Entry point demonstrating perimeter and area calculation for Circle, Rectangle, and Triangle. </p>
 
 <p class="definition">Definition in file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
 </div><h2 class="groupheader">Function Documentation</h2>
-<a id="a09a13ec9b68ebf99eda74f6175d80721" name="a09a13ec9b68ebf99eda74f6175d80721"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a09a13ec9b68ebf99eda74f6175d80721">&#9670;&#160;</a></span>isLargeShape()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static bool isLargeShape </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> &amp;&#160;</td>
-          <td class="paramname"><em>shape</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Free-function predicate (used as a <a class="el" href="group__grp__utils.html#gac9f4abfea40b01ace8f9921aa82560c6">geo::utils::AreaPredicate</a> function pointer) filtering shapes with area &gt;= 22. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">shape</td><td>Const reference to the shape to test. </td></tr>
-  </table>
-  </dd>
-</dl>
-<dl class="retval"><dt>Return values</dt><dd>
-  <table class="retval">
-    <tr><td class="paramname">true</td><td>If the shape's area is &gt;= 22.0. </td></tr>
-    <tr><td class="paramname">false</td><td>If the shape's area is less than 22.0. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00031">31</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="classgeo_1_1shapes_1_1Shape.html#a539f5b1c61f5e586dd7dd6131a42d3f9">geo::shapes::Shape::area()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00112">printInspectionAndFilter()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a09a13ec9b68ebf99eda74f6175d80721_cgraph.svg" width="316" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a09a13ec9b68ebf99eda74f6175d80721_icgraph.svg" width="448" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
 <a id="ae66f6b31b5ad750f1fe042a706a4e3d4" name="ae66f6b31b5ad750f1fe042a706a4e3d4"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#ae66f6b31b5ad750f1fe042a706a4e3d4">&#9670;&#160;</a></span>main()</h2>
 
@@ -239,347 +156,16 @@ Here is the caller graph for this function:</div>
       </table>
 </div><div class="memdoc">
 
-<p>Main entry point of the <code>geo_app</code> application. </p>
-<dl class="section return"><dt>Returns</dt><dd><code>0</code> on normal program completion. </dd></dl>
+<p>Runs the 2D shape perimeter and area demonstration. </p>
+<dl class="section return"><dt>Returns</dt><dd><code>0</code> on normal exit. </dd></dl>
 <p>[circle_demo]</p>
 <p>[circle_demo]</p>
+<p>[rectangle_demo]</p>
+<p>[rectangle_demo]</p>
 <p>[triangle_demo]</p>
 <p>[triangle_demo]</p>
-<p>[collection_demo]</p>
-<p>[collection_demo]</p>
 
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00165">165</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="collection_8h_source.html#l00153">geo::containers::ShapeCollection&lt; ShapeT &gt;::add()</a>, <a class="el" href="core_8h_source.html#l00062">GEO_VERSION_STRING</a>, <a class="el" href="main_8cpp_source.html#l00129">printCollectionSummary()</a>, <a class="el" href="main_8cpp_source.html#l00148">printExceptionDemo()</a>, <a class="el" href="main_8cpp_source.html#l00112">printInspectionAndFilter()</a>, <a class="el" href="main_8cpp_source.html#l00039">printShapeList()</a>, <a class="el" href="main_8cpp_source.html#l00060">printSpecificMetrics()</a>, <a class="el" href="main_8cpp_source.html#l00082">printUnitsAndTraits()</a>, and <a class="el" href="shape_8cpp_source.html#l00105">geo::shapes::Shape::setStyle()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><div class="zoom"><iframe scrolling="no" frameborder="0" src="main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph.svg" width="100%" height="600"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div></div>
-</div>
-
-</div>
-</div>
-<a id="a925afb5b2b8e823303fb452f8e87b14a" name="a925afb5b2b8e823303fb452f8e87b14a"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a925afb5b2b8e823303fb452f8e87b14a">&#9670;&#160;</a></span>printCollectionSummary()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void printCollectionSummary </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1containers_1_1ShapeCollection.html">geo::containers::ShapeCollection</a>&lt; <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> &gt; &amp;&#160;</td>
-          <td class="paramname"><em>collection</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Prints aggregate statistics and live instance counts for a <code>ShapeCollection</code>. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">collection</td><td>Populated shape collection. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00129">129</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="classgeo_1_1shapes_1_1Shape.html#a539f5b1c61f5e586dd7dd6131a42d3f9">geo::shapes::Shape::area()</a>, <a class="el" href="collection_8h_source.html#l00225">geo::containers::ShapeCollection&lt; ShapeT &gt;::largestByArea()</a>, <a class="el" href="shape_8cpp_source.html#l00093">geo::shapes::Shape::name()</a>, <a class="el" href="collection_8h_source.html#l00164">geo::containers::ShapeCollection&lt; ShapeT &gt;::size()</a>, <a class="el" href="collection_8h_source.html#l00201">geo::containers::ShapeCollection&lt; ShapeT &gt;::totalArea()</a>, and <a class="el" href="collection_8h_source.html#l00213">geo::containers::ShapeCollection&lt; ShapeT &gt;::totalPerimeter()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00165">main()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a925afb5b2b8e823303fb452f8e87b14a_cgraph.svg" width="474" height="371"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a925afb5b2b8e823303fb452f8e87b14a_icgraph.svg" width="294" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
-<a id="a00a0016fb6d486d4707b088df9082557" name="a00a0016fb6d486d4707b088df9082557"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a00a0016fb6d486d4707b088df9082557">&#9670;&#160;</a></span>printExceptionDemo()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void printExceptionDemo </td>
-          <td>(</td>
-          <td class="paramname"></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Demonstrates catching <code>InvalidGeometryException</code> on invalid triangle dimensions. </p>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00148">148</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="core_8h_source.html#l00330">geo::InvalidGeometryException::errorCode()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00165">main()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a00a0016fb6d486d4707b088df9082557_cgraph.svg" width="440" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a00a0016fb6d486d4707b088df9082557_icgraph.svg" width="268" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
-<a id="a9dc48ad1ce8025fba7c175580e02b59e" name="a9dc48ad1ce8025fba7c175580e02b59e"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a9dc48ad1ce8025fba7c175580e02b59e">&#9670;&#160;</a></span>printInspectionAndFilter()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void printInspectionAndFilter </td>
-          <td>(</td>
-          <td class="paramtype">const std::vector&lt; const <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> * &gt; &amp;&#160;</td>
-          <td class="paramname"><em>shapes</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a> &amp;&#160;</td>
-          <td class="paramname"><em>circle</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a> &amp;&#160;</td>
-          <td class="paramname"><em>rect</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Demonstrates <code>friend class GeometryInspector</code> and function-pointer shape filtering. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">shapes</td><td>Full list of shapes to filter. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">circle</td><td>Sample circle to inspect. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">rect</td><td>Sample rectangle to inspect. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00112">112</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="main_8cpp_source.html#l00031">isLargeShape()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00165">main()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a9dc48ad1ce8025fba7c175580e02b59e_cgraph.svg" width="542" height="51"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a9dc48ad1ce8025fba7c175580e02b59e_icgraph.svg" width="291" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
-<a id="a3bb7c5d4d57036117a975414c42d2480" name="a3bb7c5d4d57036117a975414c42d2480"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a3bb7c5d4d57036117a975414c42d2480">&#9670;&#160;</a></span>printShapeList()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void printShapeList </td>
-          <td>(</td>
-          <td class="paramtype">const std::vector&lt; const <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> * &gt; &amp;&#160;</td>
-          <td class="paramname"><em>shapes</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Prints perimeter, area, and bounding box details for a list of shapes. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">shapes</td><td>List of shape pointers to display. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00039">39</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="core_8cpp_source.html#l00072">geo::BoundingBox::area()</a>, <a class="el" href="classgeo_1_1shapes_1_1Shape.html#a29f5e2951de7c05e94a3a13d81b35a84">geo::shapes::Shape::boundingBox()</a>, <a class="el" href="core_8h_source.html#l00247">geo::BoundingBox::maxPoint</a>, and <a class="el" href="core_8h_source.html#l00246">geo::BoundingBox::minPoint</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00165">main()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a3bb7c5d4d57036117a975414c42d2480_cgraph.svg" width="588" height="126"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a3bb7c5d4d57036117a975414c42d2480_icgraph.svg" width="228" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
-<a id="a25a88a14c35d5313692a3e37f467689f" name="a25a88a14c35d5313692a3e37f467689f"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a25a88a14c35d5313692a3e37f467689f">&#9670;&#160;</a></span>printSpecificMetrics()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void printSpecificMetrics </td>
-          <td>(</td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a> &amp;&#160;</td>
-          <td class="paramname"><em>circle</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a> &amp;&#160;</td>
-          <td class="paramname"><em>rect</em>, </td>
-        </tr>
-        <tr>
-          <td class="paramkey"></td>
-          <td></td>
-          <td class="paramtype">const <a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a> &amp;&#160;</td>
-          <td class="paramname"><em>triSides</em>&#160;</td>
-        </tr>
-        <tr>
-          <td></td>
-          <td>)</td>
-          <td></td><td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Prints shape-specific measurements (diameter, diagonal, and triangle altitudes). </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">circle</td><td>Sample circle. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">rect</td><td>Sample rectangle. </td></tr>
-    <tr><td class="paramdir">[in]</td><td class="paramname">triSides</td><td>Sample triangle. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00060">60</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="triangle_8cpp_source.html#l00159">geo::shapes::Triangle::computeHeights()</a>, <a class="el" href="rectangle_8cpp_source.html#l00080">geo::shapes::Rectangle::diagonal()</a>, and <a class="el" href="circle_8cpp_source.html#l00064">geo::shapes::Circle::diameter()</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00165">main()</a>.</p>
-<div class="dynheader">
-Here is the call graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a25a88a14c35d5313692a3e37f467689f_cgraph.svg" width="383" height="179"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a25a88a14c35d5313692a3e37f467689f_icgraph.svg" width="264" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
-
-</div>
-</div>
-<a id="a15ff30ff153474867aada3c41d98f1bd" name="a15ff30ff153474867aada3c41d98f1bd"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a15ff30ff153474867aada3c41d98f1bd">&#9670;&#160;</a></span>printUnitsAndTraits()</h2>
-
-<div class="memitem">
-<div class="memproto">
-<table class="mlabels">
-  <tr>
-  <td class="mlabels-left">
-      <table class="memname">
-        <tr>
-          <td class="memname">static void printUnitsAndTraits </td>
-          <td>(</td>
-          <td class="paramtype"><a class="el" href="group__grp__core.html#gaf0eecf871fd4be5765ad8abd8a6ad240">geo::Scalar</a>&#160;</td>
-          <td class="paramname"><em>areaCm2</em></td><td>)</td>
-          <td></td>
-        </tr>
-      </table>
-  </td>
-  <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">static</span></span>  </td>
-  </tr>
-</table>
-</div><div class="memdoc">
-
-<p>Demonstrates unit conversion, union usage, preprocessor macros, and template traits. </p>
-<dl class="params"><dt>Parameters</dt><dd>
-  <table class="params">
-    <tr><td class="paramdir">[in]</td><td class="paramname">areaCm2</td><td>Sample rectangle area in square centimeters. </td></tr>
-  </table>
-  </dd>
-</dl>
-
-<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00082">82</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
-
-<p class="reference">References <a class="el" href="core_8h_source.html#l00274">geo::RawMetricValue::asDouble</a>, <a class="el" href="core_8h_source.html#l00075">GEO_CLAMP</a>, and <a class="el" href="core_8h_source.html#l00084">GEO_DEG_TO_RAD</a>.</p>
-
-<p class="reference">Referenced by <a class="el" href="main_8cpp_source.html#l00165">main()</a>.</p>
-<div class="dynheader">
-Here is the caller graph for this function:</div>
-<div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="main_8cpp_a15ff30ff153474867aada3c41d98f1bd_icgraph.svg" width="260" height="36"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
-</div>
+<p class="definition">Definition at line <a class="el" href="main_8cpp_source.html#l00020">20</a> of file <a class="el" href="main_8cpp_source.html">main.cpp</a>.</p>
 
 </div>
 </div>

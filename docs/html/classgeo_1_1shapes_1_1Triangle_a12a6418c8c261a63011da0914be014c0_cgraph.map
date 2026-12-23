@@ -1,9 +1,0 @@
-<map id="geo::shapes::Triangle::Triangle" name="geo::shapes::Triangle::Triangle">
-<area shape="rect" id="Node000001" title="Constructs a triangle from three 2D vertex coordinates." alt="" coords="5,37,164,77"/>
-<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Triangle.html#a5fbad7962c65027e78f74f02b759706c" title="Validates that three side lengths satisfy positivity and the triangle inequality." alt="" coords="212,5,371,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,42,198,37,199,42,165,48"/>
-<area shape="rect" id="Node000004" href="$classgeo_1_1shapes_1_1Triangle.html#a881cd574be398ae1c4f9fd079916a416" title="Returns the three vertex coordinates if constructed from vertices." alt="" coords="212,69,371,109"/>
-<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="165,67,199,72,198,78,164,72"/>
-<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1Shape.html#abf008eeab9c83a403422ae1f61af80a1" title="Validates that a geometric value is finite and strictly positive." alt="" coords="419,5,567,45"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="371,23,405,23,405,28,371,28"/>
-</map>

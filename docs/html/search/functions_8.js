@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['kind_0',['kind',['../classgeo_1_1shapes_1_1Triangle.html#abf5c4526f4fcc02a832d4c5c3eb99022',1,'geo::shapes::Triangle']]]
+  ['triangle_0',['Triangle',['../classgeo_1_1Triangle.html#addfacff8f17c57b3cfe6f587c639522b',1,'geo::Triangle']]]
 ];

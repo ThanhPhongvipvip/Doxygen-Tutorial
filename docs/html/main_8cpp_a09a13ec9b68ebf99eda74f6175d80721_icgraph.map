@@ -1,7 +1,0 @@
-<map id="isLargeShape" name="isLargeShape">
-<area shape="rect" id="Node000001" title="Free&#45;function predicate (used as a geo::utils::AreaPredicate function pointer) filtering shapes with ..." alt="" coords="333,5,443,31"/>
-<area shape="rect" id="Node000002" href="$main_8cpp.html#a9dc48ad1ce8025fba7c175580e02b59e" title="Demonstrates friend class GeometryInspector and function&#45;pointer shape filtering." alt="" coords="108,5,285,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="320,21,286,21,286,15,320,15"/>
-<area shape="rect" id="Node000003" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Main entry point of the geo_app application." alt="" coords="5,5,60,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
-</map>

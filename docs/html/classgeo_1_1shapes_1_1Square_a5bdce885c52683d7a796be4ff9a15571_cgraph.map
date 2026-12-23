@@ -1,8 +1,0 @@
-<map id="geo::shapes::Square::scale" name="geo::shapes::Square::scale">
-<area shape="rect" id="Node000001" title="Overrides two&#45;axis scaling to preserve the square invariant." alt="" coords="5,61,159,101"/>
-<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Rectangle.html#aee11fa07430790d8ce50797d9d0e5e0a" title="Uniformly scales both width and height by factor." alt="" coords="207,29,380,69"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="158,67,193,62,193,67,159,72"/>
-<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1Shape.html#abf008eeab9c83a403422ae1f61af80a1" title="Validates that a geometric value is finite and strictly positive." alt="" coords="219,93,367,133"/>
-<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="159,90,206,97,205,103,158,96"/>
-<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="254,30,251,20,258,10,272,5,293,3,318,6,331,13,329,18,316,11,293,8,273,10,261,15,257,21,259,28"/>
-</map>

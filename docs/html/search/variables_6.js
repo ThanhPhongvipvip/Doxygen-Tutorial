@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['g_5fdefaultprecision_0',['g_defaultPrecision',['../group__grp__core.html#gade1c44dda42fe6e1365e83a20d22acbf',1,'geo']]]
+  ['radius_5f_0',['radius_',['../classgeo_1_1Circle.html#a50c08e5026ba6eff6a068bc84719ecf3',1,'geo::Circle']]]
 ];

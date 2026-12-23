@@ -7,14 +7,11 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 
 set(GEO_COMPILE_WARNINGS -Wall -Wextra -Wpedantic -Wshadow -Wconversion)
 
-# Core library containing data types, shape classes, and utilities
+# Core 2D shape library (Circle, Rectangle, Triangle)
 add_library(geo_lib STATIC
-    src/core.cpp
-    src/shapes/shape.cpp
-    src/shapes/circle.cpp
-    src/shapes/rectangle.cpp
-    src/shapes/triangle.cpp
-    src/utils.cpp
+    src/circle.cpp
+    src/rectangle.cpp
+    src/triangle.cpp
 )
 
 target_include_directories(geo_lib
@@ -38,7 +35,7 @@ if(DOXYGEN_FOUND)
     add_custom_target(docs
         COMMAND ${DOXYGEN_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/Doxyfile
         WORKING_DIRECTORY ${CMAKE_CURRENT_SOURCE_DIR}
-        COMMENT "Đang sinh tài liệu HTML bằng Doxygen..."
+        COMMENT "Generating HTML documentation with Doxygen..."
         VERBATIM
     )
 endif()

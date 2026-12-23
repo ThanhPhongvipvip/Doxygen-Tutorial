@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['b_5f_0',['b_',['../classgeo_1_1shapes_1_1Triangle.html#a6661d74fb4227ed4530f4aa0e56f15bd',1,'geo::shapes::Triangle']]]
+  ['b_5f_0',['b_',['../classgeo_1_1Triangle.html#ac6bfdd4d033c449a257731c0882fadd7',1,'geo::Triangle']]]
 ];

@@ -1,8 +1,7 @@
 var searchData=
 [
-  ['ký_20hiệu_20thẻ_20lệnh_3a_20tt_20tt_20hay_20tt_20tt_0',['Ký hiệu thẻ lệnh: &lt;tt&gt;@&lt;/tt&gt; hay &lt;tt&gt;\&lt;/tt&gt;?',['../index.html#autotoc_md11',1,'']]],
-  ['kết_20chéo_20công_20thức_20toán_20đoạn_20mã_20và_20biểu_20đồ_1',['Nhóm 4: Liên kết chéo, công thức toán, đoạn mã và biểu đồ',['../index.html#autotoc_md16',1,'']]],
-  ['kết_20quả_2',['Bước 3: Chạy sinh tài liệu và xem kết quả',['../index.html#autotoc_md7',1,'']]],
-  ['kiện_20hợp_20đồng_20cảnh_20báo_20và_20theo_20dõi_3',['Nhóm 3: Điều kiện hợp đồng, cảnh báo và theo dõi',['../index.html#autotoc_md15',1,'']]],
-  ['kind_4',['kind',['../classgeo_1_1shapes_1_1Triangle.html#abf5c4526f4fcc02a832d4c5c3eb99022',1,'geo::shapes::Triangle']]]
+  ['mã_20và_20biểu_20đồ_0',['Nhóm 4: Liên kết chéo, công thức toán, đoạn mã và biểu đồ',['../index.html#autotoc_md16',1,'']]],
+  ['mô_20tả_20tệp_20lớp_20và_20phân_20nhóm_1',['Nhóm 1: Mô tả tệp, lớp và phân nhóm',['../index.html#autotoc_md13',1,'']]],
+  ['main_2',['main',['../main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main.cpp']]],
+  ['main_2ecpp_3',['main.cpp',['../main_8cpp.html',1,'']]]
 ];

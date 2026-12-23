@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>GeoCalc: include/geo/shapes/triangle.h File Reference</title>
+<title>GeoCalc: include/triangle.h File Reference</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -43,7 +43,7 @@ window.MathJax = {
   <td id="projectalign">
    <div id="projectname">GeoCalc<span id="projectnumber">&#160;1.0.0</span>
    </div>
-   <div id="projectbrief">2D Geometry Library &amp; Doxygen C++17 Reference</div>
+   <div id="projectbrief">Simple C++17 2D Geometry Calculator (Circle, Rectangle, Triangle)</div>
   </td>
  </tr>
  </tbody>
@@ -108,62 +108,43 @@ $(document).ready(function(){initNavTree('triangle_8h.html',''); initResizable()
 <div class="header">
   <div class="summary">
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#namespaces">Namespaces</a> &#124;
-<a href="#enum-members">Enumerations</a>  </div>
-  <div class="headertitle"><div class="title">triangle.h File Reference<div class="ingroups"><a class="el" href="group__grp__shapes.html">Shapes — 2D Geometry Class Hierarchy</a></div></div></div>
+<a href="#namespaces">Namespaces</a>  </div>
+  <div class="headertitle"><div class="title">triangle.h File Reference<div class="ingroups"><a class="el" href="group__grp__shapes.html">2D Shapes</a></div></div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Definitions of the triangle class <a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a> and classification <a class="el" href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">geo::shapes::TriangleKind</a>.  
+<p>Definition of the <a class="el" href="classgeo_1_1Triangle.html">geo::Triangle</a> class.  
 <a href="#details">More...</a></p>
-<div class="textblock"><code>#include &quot;<a class="el" href="shape_8h_source.html">geo/shapes/shape.h</a>&quot;</code><br />
-<code>#include &lt;optional&gt;</code><br />
+<div class="textblock"><code>#include &quot;<a class="el" href="shape_8h_source.html">shape.h</a>&quot;</code><br />
 </div><div class="textblock"><div class="dynheader">
 Include dependency graph for triangle.h:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="triangle_8h__incl.svg" width="463" height="271"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="triangle_8h__incl.svg" width="184" height="183"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div><div class="textblock"><div class="dynheader">
 This graph shows which files directly or indirectly include this file:</div>
 <div class="dyncontent">
-<div class="center"><iframe scrolling="no" frameborder="0" src="triangle_8h__dep__incl.svg" width="436" height="198"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
+<div class="center"><iframe scrolling="no" frameborder="0" src="triangle_8h__dep__incl.svg" width="264" height="110"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
 </div>
 </div>
 <p><a href="triangle_8h_source.html">Go to the source code of this file.</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a triangle in the 2D plane defined by 3 side lengths or 3 vertices.  <a href="classgeo_1_1shapes_1_1Triangle.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structgeo_1_1shapes_1_1Triangle_1_1Vertices.html">geo::shapes::Triangle::Vertices</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Trio of vertex coordinates \( (P_1, P_2, P_3) \) defining a triangle in the plane.  <a href="structgeo_1_1shapes_1_1Triangle_1_1Vertices.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1Triangle.html">geo::Triangle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a triangle defined by three side lengths.  <a href="classgeo_1_1Triangle.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="namespaces" name="namespaces"></a>
 Namespaces</h2></td></tr>
 <tr class="memitem:namespacegeo" id="r_namespacegeo"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacegeo.html">geo</a></td></tr>
-<tr class="memdesc:namespacegeo"><td class="mdescLeft">&#160;</td><td class="mdescRight">Root namespace for the entire GeoCalc geometry library. <br /></td></tr>
+<tr class="memdesc:namespacegeo"><td class="mdescLeft">&#160;</td><td class="mdescRight">Root namespace of the GeoCalc 2D geometry library. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:namespacegeo_1_1shapes" id="r_namespacegeo_1_1shapes"><td class="memItemLeft" align="right" valign="top">namespace &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacegeo_1_1shapes.html">geo::shapes</a></td></tr>
-<tr class="memdesc:namespacegeo_1_1shapes"><td class="mdescLeft">&#160;</td><td class="mdescRight">Namespace containing the printable interface, abstract base class, and concrete 2D shapes. <br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-</table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:ga73dac7510de2cf5adc5162aa2ce03554" id="r_ga73dac7510de2cf5adc5162aa2ce03554"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">geo::shapes::TriangleKind</a> { <a class="el" href="group__grp__shapes.html#gga73dac7510de2cf5adc5162aa2ce03554a58501c1bbd5b9e2b1ae1a91707485d12">geo::shapes::TriangleKind::Equilateral</a>
-, <a class="el" href="group__grp__shapes.html#gga73dac7510de2cf5adc5162aa2ce03554a712765c6d7744cb19106cbc0cfb1dddc">geo::shapes::TriangleKind::Isosceles</a>
-, <a class="el" href="group__grp__shapes.html#gga73dac7510de2cf5adc5162aa2ce03554a87220b07f4279a6385e602b6f74fa31c">geo::shapes::TriangleKind::Scalene</a>
- }</td></tr>
-<tr class="memdesc:ga73dac7510de2cf5adc5162aa2ce03554"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classification of a triangle by the lengths of its three sides (<code>enum class</code>).  <a href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">More...</a><br /></td></tr>
-<tr class="separator:ga73dac7510de2cf5adc5162aa2ce03554"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<div class="textblock"><p>Definitions of the triangle class <a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a> and classification <a class="el" href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">geo::shapes::TriangleKind</a>. </p>
-<p>Demonstrates constructor overloading, block MathJax Heron's formula, output parameters <code>@param[out]</code>, <code>std::optional</code>, and <code>@bug</code>, <code>@warning</code>, and <code>@snippet</code> tags. </p><dl class="section author"><dt>Author</dt><dd>GeoCalc Team </dd></dl>
-<dl class="section date"><dt>Date</dt><dd>2026-12-23 </dd></dl>
+<div class="textblock"><p>Definition of the <a class="el" href="classgeo_1_1Triangle.html">geo::Triangle</a> class. </p>
+<dl class="section author"><dt>Author</dt><dd>GeoCalc Team </dd></dl>
 <dl class="section version"><dt>Version</dt><dd>1.0.0 </dd></dl>
-<dl class="section copyright"><dt>Copyright</dt><dd>MIT License </dd></dl>
 
 <p class="definition">Definition in file <a class="el" href="triangle_8h_source.html">triangle.h</a>.</p>
 </div></div><!-- contents -->
@@ -171,7 +152,7 @@ Enumerations</h2></td></tr>
 <!-- start footer part -->
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
-    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="dir_f72204972820199c338573a353ab5e66.html">geo</a></li><li class="navelem"><a class="el" href="dir_09ed086605931f9457292cc8b371b57c.html">shapes</a></li><li class="navelem"><a class="el" href="triangle_8h.html">triangle.h</a></li>
+    <li class="navelem"><a class="el" href="dir_d44c64559bbebec7f509842c48db8b23.html">include</a></li><li class="navelem"><a class="el" href="triangle_8h.html">triangle.h</a></li>
     <li class="footer">Generated by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
   </ul>
 </div>

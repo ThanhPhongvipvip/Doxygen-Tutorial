@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['list_0',['list',['../bug.html',1,'Bug List'],['../deprecated.html',1,'Deprecated List'],['../test.html',1,'Test List'],['../todo.html',1,'Todo List']]]
+  ['đặt_20sử_20dụng_20doxygen_0',['Hướng dẫn cài đặt, sử dụng Doxygen',['../index.html',1,'']]]
 ];

@@ -1,9 +1,0 @@
-<map id="geo::shapes::Shape::name" name="geo::shapes::Shape::name">
-<area shape="rect" id="Node000001" title="Gets the current name of the shape." alt="" coords="336,35,484,75"/>
-<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Shape.html#ade02148dfcd3de199cd962dc781aedfb" title="Move assignment operator (keeps current ID, moves name and style)." alt="" coords="124,5,272,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="321,45,272,38,273,33,322,40"/>
-<area shape="rect" id="Node000003" href="$main_8cpp.html#a925afb5b2b8e823303fb452f8e87b14a" title="Prints aggregate statistics and live instance counts for a ShapeCollection." alt="" coords="108,70,288,95"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="322,69,289,73,288,68,322,64"/>
-<area shape="rect" id="Node000004" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Main entry point of the geo_app application." alt="" coords="5,70,60,95"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,85,60,85,60,80,94,80"/>
-</map>

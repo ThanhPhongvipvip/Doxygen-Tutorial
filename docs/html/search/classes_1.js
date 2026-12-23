@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['circle_0',['Circle',['../classgeo_1_1shapes_1_1Circle.html',1,'geo::shapes']]]
+  ['rectangle_0',['Rectangle',['../classgeo_1_1Rectangle.html',1,'geo']]]
 ];

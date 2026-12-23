@@ -5,7 +5,7 @@
 <meta http-equiv="X-UA-Compatible" content="IE=11"/>
 <meta name="generator" content="Doxygen 1.9.8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>GeoCalc: Shapes — 2D Geometry Class Hierarchy</title>
+<title>GeoCalc: 2D Shapes</title>
 <link href="tabs.css" rel="stylesheet" type="text/css"/>
 <script type="text/javascript" src="jquery.js"></script>
 <script type="text/javascript" src="dynsections.js"></script>
@@ -43,7 +43,7 @@ window.MathJax = {
   <td id="projectalign">
    <div id="projectname">GeoCalc<span id="projectnumber">&#160;1.0.0</span>
    </div>
-   <div id="projectbrief">2D Geometry Library &amp; Doxygen C++17 Reference</div>
+   <div id="projectbrief">Simple C++17 2D Geometry Calculator (Circle, Rectangle, Triangle)</div>
   </td>
  </tr>
  </tbody>
@@ -109,78 +109,67 @@ $(document).ready(function(){initNavTree('group__grp__shapes.html',''); initResi
   <div class="summary">
 <a href="#files">Files</a> &#124;
 <a href="#nested-classes">Classes</a> &#124;
-<a href="#enum-members">Enumerations</a>  </div>
-  <div class="headertitle"><div class="title">Shapes — 2D Geometry Class Hierarchy</div></div>
+<a href="#var-members">Variables</a>  </div>
+  <div class="headertitle"><div class="title">2D Shapes</div></div>
 </div><!--header-->
 <div class="contents">
 
-<p>Interface <code>IPrintable</code>, abstract class <code>Shape</code>, and concrete shape classes: <code>Circle</code>, <code>Rectangle</code>, <code>Square</code>, <code>Triangle</code>.  
+<p>Abstract base class <code>Shape</code> and concrete 2D shapes: <code>Circle</code>, <code>Rectangle</code>, and <code>Triangle</code>.  
 <a href="#details">More...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="files" name="files"></a>
 Files</h2></td></tr>
 <tr class="memitem:circle_8h" id="r_circle_8h"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="circle_8h.html">circle.h</a></td></tr>
-<tr class="memdesc:circle_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definition of the circle class <a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a>. <br /></td></tr>
+<tr class="memdesc:circle_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definition of the <a class="el" href="classgeo_1_1Circle.html">geo::Circle</a> class. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:rectangle_8h" id="r_rectangle_8h"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="rectangle_8h.html">rectangle.h</a></td></tr>
-<tr class="memdesc:rectangle_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definitions of the rectangle class <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a> and square class <a class="el" href="classgeo_1_1shapes_1_1Square.html">geo::shapes::Square</a>. <br /></td></tr>
+<tr class="memdesc:rectangle_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definition of the <a class="el" href="classgeo_1_1Rectangle.html">geo::Rectangle</a> class. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:shape_8h" id="r_shape_8h"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="shape_8h.html">shape.h</a></td></tr>
-<tr class="memdesc:shape_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definitions of the <a class="el" href="classgeo_1_1shapes_1_1IPrintable.html">geo::shapes::IPrintable</a> interface and the abstract base class <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a>. <br /></td></tr>
+<tr class="memdesc:shape_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abstract base class <a class="el" href="classgeo_1_1Shape.html">geo::Shape</a> and mathematical constants. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:triangle_8h" id="r_triangle_8h"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="triangle_8h.html">triangle.h</a></td></tr>
-<tr class="memdesc:triangle_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definitions of the triangle class <a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a> and classification <a class="el" href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">geo::shapes::TriangleKind</a>. <br /></td></tr>
+<tr class="memdesc:triangle_8h"><td class="mdescLeft">&#160;</td><td class="mdescRight">Definition of the <a class="el" href="classgeo_1_1Triangle.html">geo::Triangle</a> class. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:circle_8cpp" id="r_circle_8cpp"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="circle_8cpp.html">circle.cpp</a></td></tr>
-<tr class="memdesc:circle_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of the circle class <a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a>. <br /></td></tr>
+<tr class="memdesc:circle_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of <a class="el" href="classgeo_1_1Circle.html">geo::Circle</a>. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:rectangle_8cpp" id="r_rectangle_8cpp"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="rectangle_8cpp.html">rectangle.cpp</a></td></tr>
-<tr class="memdesc:rectangle_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of the rectangle class <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a> and square class <a class="el" href="classgeo_1_1shapes_1_1Square.html">geo::shapes::Square</a>. <br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:shape_8cpp" id="r_shape_8cpp"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="shape_8cpp.html">shape.cpp</a></td></tr>
-<tr class="memdesc:shape_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of the abstract base class <a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a> and its static members. <br /></td></tr>
+<tr class="memdesc:rectangle_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of <a class="el" href="classgeo_1_1Rectangle.html">geo::Rectangle</a>. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:triangle_8cpp" id="r_triangle_8cpp"><td class="memItemLeft" align="right" valign="top">file &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="triangle_8cpp.html">triangle.cpp</a></td></tr>
-<tr class="memdesc:triangle_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of the triangle class <a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a>. <br /></td></tr>
+<tr class="memdesc:triangle_8cpp"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implementation of <a class="el" href="classgeo_1_1Triangle.html">geo::Triangle</a>. <br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Classes</h2></td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1Circle.html">geo::shapes::Circle</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a circle in the 2D plane with a center point and positive radius.  <a href="classgeo_1_1shapes_1_1Circle.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1Circle.html">geo::Circle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a circle defined by a positive radius.  <a href="classgeo_1_1Circle.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">geo::shapes::Rectangle</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents an axis-aligned rectangle in the 2D plane.  <a href="classgeo_1_1shapes_1_1Rectangle.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1Rectangle.html">geo::Rectangle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a rectangle defined by positive width and height.  <a href="classgeo_1_1Rectangle.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1Square.html">geo::shapes::Square</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Specialized square class derived from <a class="el" href="classgeo_1_1shapes_1_1Rectangle.html">Rectangle</a> (3rd inheritance level).  <a href="classgeo_1_1shapes_1_1Square.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1Shape.html">geo::Shape</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abstract base class representing a 2D geometric shape.  <a href="classgeo_1_1Shape.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">interface &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1IPrintable.html">geo::shapes::IPrintable</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Pure virtual interface for any object that can be formatted as a string.  <a href="classgeo_1_1shapes_1_1IPrintable.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1Shape.html">geo::shapes::Shape</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Abstract base class representing a 2D geometric shape with perimeter and area.  <a href="classgeo_1_1shapes_1_1Shape.html#details">More...</a><br /></td></tr>
-<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
-<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1shapes_1_1Triangle.html">geo::shapes::Triangle</a></td></tr>
-<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a triangle in the 2D plane defined by 3 side lengths or 3 vertices.  <a href="classgeo_1_1shapes_1_1Triangle.html#details">More...</a><br /></td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classgeo_1_1Triangle.html">geo::Triangle</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Represents a triangle defined by three side lengths.  <a href="classgeo_1_1Triangle.html#details">More...</a><br /></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
-<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="enum-members" name="enum-members"></a>
-Enumerations</h2></td></tr>
-<tr class="memitem:ga73dac7510de2cf5adc5162aa2ce03554" id="r_ga73dac7510de2cf5adc5162aa2ce03554"><td class="memItemLeft" align="right" valign="top">enum class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">geo::shapes::TriangleKind</a> { <a class="el" href="group__grp__shapes.html#gga73dac7510de2cf5adc5162aa2ce03554a58501c1bbd5b9e2b1ae1a91707485d12">geo::shapes::TriangleKind::Equilateral</a>
-, <a class="el" href="group__grp__shapes.html#gga73dac7510de2cf5adc5162aa2ce03554a712765c6d7744cb19106cbc0cfb1dddc">geo::shapes::TriangleKind::Isosceles</a>
-, <a class="el" href="group__grp__shapes.html#gga73dac7510de2cf5adc5162aa2ce03554a87220b07f4279a6385e602b6f74fa31c">geo::shapes::TriangleKind::Scalene</a>
- }</td></tr>
-<tr class="memdesc:ga73dac7510de2cf5adc5162aa2ce03554"><td class="mdescLeft">&#160;</td><td class="mdescRight">Classification of a triangle by the lengths of its three sides (<code>enum class</code>).  <a href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">More...</a><br /></td></tr>
-<tr class="separator:ga73dac7510de2cf5adc5162aa2ce03554"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="var-members" name="var-members"></a>
+Variables</h2></td></tr>
+<tr class="memitem:gadeb39fb7706a4177189166518ce7c88e" id="r_gadeb39fb7706a4177189166518ce7c88e"><td class="memItemLeft" align="right" valign="top">constexpr double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__grp__shapes.html#gadeb39fb7706a4177189166518ce7c88e">geo::PI</a> = 3.14159265358979323846</td></tr>
+<tr class="memdesc:gadeb39fb7706a4177189166518ce7c88e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Mathematical constant Pi ( \( \pi \)).  <br /></td></tr>
+<tr class="separator:gadeb39fb7706a4177189166518ce7c88e"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ga99faaf25582cfb58fe8d52b6266eb936" id="r_ga99faaf25582cfb58fe8d52b6266eb936"><td class="memItemLeft" align="right" valign="top">constexpr double&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="group__grp__shapes.html#ga99faaf25582cfb58fe8d52b6266eb936">geo::EPSILON</a> = 1e-9</td></tr>
+<tr class="memdesc:ga99faaf25582cfb58fe8d52b6266eb936"><td class="mdescLeft">&#160;</td><td class="mdescRight">Floating-point tolerance used for geometric validation.  <br /></td></tr>
+<tr class="separator:ga99faaf25582cfb58fe8d52b6266eb936"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
-<p>Interface <code>IPrintable</code>, abstract class <code>Shape</code>, and concrete shape classes: <code>Circle</code>, <code>Rectangle</code>, <code>Square</code>, <code>Triangle</code>. </p>
-<p>Inheritance and collaboration hierarchy of the Shapes module (rendered via Graphviz DOT): </p><div class="dotgraph">
-<iframe scrolling="no" frameborder="0" src="dot_inline_dotgraph_1.svg" width="363" height="347"><p><b>This browser is not able to show SVG: try Firefox, Chrome, Safari, or Opera instead.</b></p></iframe></div>
- <h2 class="groupheader">Enumeration Type Documentation</h2>
-<a id="ga73dac7510de2cf5adc5162aa2ce03554" name="ga73dac7510de2cf5adc5162aa2ce03554"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#ga73dac7510de2cf5adc5162aa2ce03554">&#9670;&#160;</a></span>TriangleKind</h2>
+<p>Abstract base class <code>Shape</code> and concrete 2D shapes: <code>Circle</code>, <code>Rectangle</code>, and <code>Triangle</code>. </p>
+<h2 class="groupheader">Variable Documentation</h2>
+<a id="ga99faaf25582cfb58fe8d52b6266eb936" name="ga99faaf25582cfb58fe8d52b6266eb936"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga99faaf25582cfb58fe8d52b6266eb936">&#9670;&#160;</a></span>EPSILON</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -189,27 +178,49 @@ Enumerations</h2></td></tr>
   <td class="mlabels-left">
       <table class="memname">
         <tr>
-          <td class="memname">enum class <a class="el" href="group__grp__shapes.html#ga73dac7510de2cf5adc5162aa2ce03554">geo::shapes::TriangleKind</a></td>
+          <td class="memname">constexpr double geo::EPSILON = 1e-9</td>
         </tr>
       </table>
   </td>
   <td class="mlabels-right">
-<span class="mlabels"><span class="mlabel">strong</span></span>  </td>
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
   </tr>
 </table>
 </div><div class="memdoc">
 
-<p>Classification of a triangle by the lengths of its three sides (<code>enum class</code>). </p>
-<table class="fieldtable">
-<tr><th colspan="2">Enumerator</th></tr><tr><td class="fieldname"><a id="gga73dac7510de2cf5adc5162aa2ce03554a58501c1bbd5b9e2b1ae1a91707485d12" name="gga73dac7510de2cf5adc5162aa2ce03554a58501c1bbd5b9e2b1ae1a91707485d12"></a>Equilateral&#160;</td><td class="fielddoc"><p>Equilateral triangle (all three sides equal). </p>
-</td></tr>
-<tr><td class="fieldname"><a id="gga73dac7510de2cf5adc5162aa2ce03554a712765c6d7744cb19106cbc0cfb1dddc" name="gga73dac7510de2cf5adc5162aa2ce03554a712765c6d7744cb19106cbc0cfb1dddc"></a>Isosceles&#160;</td><td class="fielddoc"><p>Isosceles triangle (two sides equal). </p>
-</td></tr>
-<tr><td class="fieldname"><a id="gga73dac7510de2cf5adc5162aa2ce03554a87220b07f4279a6385e602b6f74fa31c" name="gga73dac7510de2cf5adc5162aa2ce03554a87220b07f4279a6385e602b6f74fa31c"></a>Scalene&#160;</td><td class="fielddoc"><p>Scalene triangle (all three sides distinct). </p>
-</td></tr>
-</table>
+<p>Floating-point tolerance used for geometric validation. </p>
 
-<p class="definition">Definition at line <a class="el" href="triangle_8h_source.html#l00025">25</a> of file <a class="el" href="triangle_8h_source.html">triangle.h</a>.</p>
+<p class="definition">Definition at line <a class="el" href="shape_8h_source.html#l00035">35</a> of file <a class="el" href="shape_8h_source.html">shape.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="triangle_8cpp_source.html#l00014">geo::Triangle::Triangle()</a>.</p>
+
+</div>
+</div>
+<a id="gadeb39fb7706a4177189166518ce7c88e" name="gadeb39fb7706a4177189166518ce7c88e"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#gadeb39fb7706a4177189166518ce7c88e">&#9670;&#160;</a></span>PI</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">constexpr double geo::PI = 3.14159265358979323846</td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span><span class="mlabel">constexpr</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Mathematical constant Pi ( \( \pi \)). </p>
+
+<p class="definition">Definition at line <a class="el" href="shape_8h_source.html#l00029">29</a> of file <a class="el" href="shape_8h_source.html">shape.h</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="circle_8cpp_source.html#l00015">geo::Circle::area()</a>, and <a class="el" href="circle_8cpp_source.html#l00019">geo::Circle::perimeter()</a>.</p>
 
 </div>
 </div>

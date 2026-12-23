@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['boundingbox_0',['BoundingBox',['../structgeo_1_1BoundingBox.html',1,'geo']]]
+  ['circle_0',['Circle',['../classgeo_1_1Circle.html',1,'geo']]]
 ];

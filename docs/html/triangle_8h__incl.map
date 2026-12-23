@@ -1,21 +1,9 @@
-<map id="include/geo/shapes/triangle.h" name="include/geo/shapes/triangle.h">
-<area shape="rect" id="Node000001" title="Definitions of the triangle class geo::shapes::Triangle and classification geo::shapes::TriangleKind." alt="" coords="215,5,361,45"/>
-<area shape="rect" id="Node000002" href="$shape_8h.html" title="Definitions of the geo::shapes::IPrintable interface and the abstract base class geo::shapes::Shape." alt="" coords="145,93,295,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="274,47,241,84,237,81,270,44"/>
-<area shape="rect" id="Node000009" title=" " alt="" coords="320,93,395,119"/>
-<area shape="poly" id="edge10_Node000001_Node000009" title=" " alt="" coords="307,44,340,81,336,84,303,47"/>
-<area shape="rect" id="Node000003" href="$core_8h.html" title="Core foundations of the GeoCalc library: macros, constants, geometry types, and exceptions." alt="" coords="92,167,183,192"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="208,121,163,160,160,155,205,117"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="5,240,69,265"/>
-<area shape="poly" id="edge6_Node000002_Node000004" title=" " alt="" coords="172,121,125,140,102,153,82,169,60,197,47,228,42,226,56,195,78,165,99,148,123,135,170,116"/>
-<area shape="rect" id="Node000006" title=" " alt="" coords="205,240,264,265"/>
-<area shape="poly" id="edge8_Node000002_Node000006" title=" " alt="" coords="224,119,235,226,229,227,219,119"/>
-<area shape="rect" id="Node000007" title=" " alt="" coords="257,167,335,192"/>
-<area shape="poly" id="edge7_Node000002_Node000007" title=" " alt="" coords="234,117,275,155,272,159,230,121"/>
-<area shape="rect" id="Node000008" title=" " alt="" coords="359,167,457,192"/>
-<area shape="poly" id="edge9_Node000002_Node000008" title=" " alt="" coords="251,116,365,159,364,164,249,121"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="123,194,66,234,63,230,120,190"/>
-<area shape="rect" id="Node000005" title=" " alt="" coords="94,240,181,265"/>
-<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="140,192,140,226,135,226,135,192"/>
-<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="155,190,209,229,206,234,151,194"/>
+<map id="include/triangle.h" name="include/triangle.h">
+<area shape="rect" id="Node000001" title="Definition of the geo::Triangle class." alt="" coords="19,5,153,31"/>
+<area shape="rect" id="Node000002" href="$shape_8h.html" title="Abstract base class geo::Shape and mathematical constants." alt="" coords="49,79,123,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,31,89,65,83,65,83,31"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="5,152,68,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,106,55,142,50,139,76,103"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="92,152,179,177"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="96,103,122,139,117,142,92,106"/>
 </map>

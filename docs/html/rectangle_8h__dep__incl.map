@@ -1,7 +1,7 @@
-<map id="include/geo/shapes/rectangle.h" name="include/geo/shapes/rectangle.h">
-<area shape="rect" id="Node000001" title="Definitions of the rectangle class geo::shapes::Rectangle and square class geo::shapes::Square." alt="" coords="69,5,215,45"/>
-<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Main application (geo_app) demonstrating all features of the GeoCalc library." alt="" coords="5,93,111,119"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="114,57,72,95,69,91,110,53"/>
-<area shape="rect" id="Node000003" href="$rectangle_8cpp.html" title="Implementation of the rectangle class geo::shapes::Rectangle and square class geo::shapes::Square." alt="" coords="135,93,317,119"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="174,53,215,91,212,95,170,57"/>
+<map id="include/rectangle.h" name="include/rectangle.h">
+<area shape="rect" id="Node000001" title="Definition of the geo::Rectangle class." alt="" coords="57,5,203,31"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Entry point demonstrating perimeter and area calculation for Circle, Rectangle, and Triangle." alt="" coords="5,79,111,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="110,43,72,80,68,77,106,39"/>
+<area shape="rect" id="Node000003" href="$rectangle_8cpp.html" title="Implementation of geo::Rectangle." alt="" coords="135,79,269,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="154,39,192,77,188,80,150,43"/>
 </map>

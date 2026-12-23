@@ -1,7 +1,0 @@
-<map id="geo::InvalidGeometryException::errorCode" name="geo::InvalidGeometryException::errorCode">
-<area shape="rect" id="Node000001" title="Retrieves the error code associated with this exception." alt="" coords="311,5,537,45"/>
-<area shape="rect" id="Node000002" href="$main_8cpp.html#a00a0016fb6d486d4707b088df9082557" title="Demonstrates catching InvalidGeometryException on invalid triangle dimensions." alt="" coords="108,13,263,38"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="297,28,263,28,263,23,297,23"/>
-<area shape="rect" id="Node000003" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Main entry point of the geo_app application." alt="" coords="5,13,60,38"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,28,60,28,60,23,94,23"/>
-</map>

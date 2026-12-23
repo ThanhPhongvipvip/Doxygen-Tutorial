@@ -1,5 +1,0 @@
-<map id="geo::shapes::Circle::scale" name="geo::shapes::Circle::scale">
-<area shape="rect" id="Node000001" title="Multiplies the current radius by factor." alt="" coords="5,5,151,45"/>
-<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Shape.html#abf008eeab9c83a403422ae1f61af80a1" title="Validates that a geometric value is finite and strictly positive." alt="" coords="199,5,347,45"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="151,23,185,23,185,28,151,28"/>
-</map>

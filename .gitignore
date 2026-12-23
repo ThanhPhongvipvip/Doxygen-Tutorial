@@ -1,4 +1,8 @@
-# CMake build / binary directory
+# CMake build & compiled binaries
 build/
 
+# Doxygen generated documentation
+docs/
 
+# Editor / IDE local settings
+.vscode/

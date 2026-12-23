@@ -1,9 +1,0 @@
-<map id="geo::BoundingBox::width" name="geo::BoundingBox::width">
-<area shape="rect" id="Node000001" title="Gets the width of the bounding box." alt="" coords="496,5,680,31"/>
-<area shape="rect" id="Node000002" href="$structgeo_1_1BoundingBox.html#a3ac7fbdcd25f6618bbea5bf2d2b968bf" title="Computes the area of the bounding rectangle." alt="" coords="271,5,448,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="482,21,448,21,448,15,482,15"/>
-<area shape="rect" id="Node000003" href="$main_8cpp.html#a3bb7c5d4d57036117a975414c42d2480" title="Prints perimeter, area, and bounding box details for a list of shapes." alt="" coords="108,5,223,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,21,223,21,223,15,257,15"/>
-<area shape="rect" id="Node000004" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title="Main entry point of the geo_app application." alt="" coords="5,5,60,31"/>
-<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
-</map>

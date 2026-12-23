@@ -1,7 +1,0 @@
-<map id="geo::shapes::Triangle" name="geo::shapes::Triangle">
-<area shape="rect" id="Node000001" title="Represents a triangle in the 2D plane defined by 3 side lengths or 3 vertices." alt="" coords="11,152,170,177"/>
-<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Shape.html" title="Abstract base class representing a 2D geometric shape with perimeter and area." alt="" coords="17,79,165,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,118,93,152,88,152,88,118"/>
-<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1IPrintable.html" title="Pure virtual interface for any object that can be formatted as a string." alt="" coords="5,5,176,31"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="93,44,93,79,88,79,88,44"/>
-</map>

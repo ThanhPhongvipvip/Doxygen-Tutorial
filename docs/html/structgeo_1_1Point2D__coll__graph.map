@@ -1,5 +1,0 @@
-<map id="geo::Point2D" name="geo::Point2D">
-<area shape="rect" id="Node000001" title="Two&#45;dimensional point in the Cartesian plane ." alt="" coords="5,108,111,133"/>
-<area shape="rect" id="Node000002" title=" " alt="" coords="25,5,91,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="61,45,61,108,55,108,55,45"/>
-</map>

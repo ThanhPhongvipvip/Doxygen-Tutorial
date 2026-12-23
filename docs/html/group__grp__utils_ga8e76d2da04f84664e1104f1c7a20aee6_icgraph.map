@@ -1,5 +1,0 @@
-<map id="geo::utils::formatMetric" name="geo::utils::formatMetric">
-<area shape="rect" id="Node000001" title="Formats a floating&#45;point value as a string with the specified decimal precision." alt="" coords="228,5,403,31"/>
-<area shape="rect" id="Node000002" href="$group__grp__utils.html#ga92e29629dd5e43d14fa8188e78ad8cbb" title="Formats a floating&#45;point value along with a length or area unit symbol." alt="" coords="5,5,180,31"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="214,21,180,21,180,15,214,15"/>
-</map>

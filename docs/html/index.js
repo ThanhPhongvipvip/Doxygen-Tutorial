@@ -18,7 +18,6 @@ var index =
         [ "Nhóm 2: Hàm, tham số, template và ngoại lệ", "index.html#autotoc_md14", null ],
         [ "Nhóm 3: Điều kiện hợp đồng, cảnh báo và theo dõi", "index.html#autotoc_md15", null ],
         [ "Nhóm 4: Liên kết chéo, công thức toán, đoạn mã và biểu đồ", "index.html#autotoc_md16", null ]
-      ] ],
-      [ "Mẫu comment hoàn chỉnh cho một hàm C++", "index.html#autotoc_md17", null ]
+      ] ]
     ] ]
 ];

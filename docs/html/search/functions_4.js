@@ -1,7 +1,4 @@
 var searchData=
 [
-  ['empty_0',['empty',['../classgeo_1_1containers_1_1ShapeCollection.html#abb83ec299e41fbbefef599e06308c252',1,'geo::containers::ShapeCollection']]],
-  ['end_1',['end',['../classgeo_1_1containers_1_1ShapeCollection.html#aa08044d445d82aafe2d590bd94099512',1,'geo::containers::ShapeCollection']]],
-  ['epsilon_2',['epsilon',['../structgeo_1_1containers_1_1PrecisionTraits.html#af6650907e023039d41d9dc684fd04497',1,'geo::containers::PrecisionTraits::epsilon()'],['../structgeo_1_1containers_1_1PrecisionTraits_3_01float_01_4.html#a0f3756b727a8b5a9e2a9fad543848a45',1,'geo::containers::PrecisionTraits&lt; float &gt;::epsilon()'],['../structgeo_1_1containers_1_1PrecisionTraits_3_01double_01_4.html#abe0c6c6b8fc05a37ff579fa41c1fa373',1,'geo::containers::PrecisionTraits&lt; double &gt;::epsilon()']]],
-  ['errorcode_3',['errorCode',['../classgeo_1_1InvalidGeometryException.html#a45e9380f96e22e696872e8408caad6d8',1,'geo::InvalidGeometryException']]]
+  ['name_0',['name',['../classgeo_1_1Circle.html#a7efc648691846a0ca505e866f808a33a',1,'geo::Circle::name()'],['../classgeo_1_1Rectangle.html#a76d426226b6750a81a455a882c2c2633',1,'geo::Rectangle::name()'],['../classgeo_1_1Shape.html#a41e04c7ad212a39958124f3ff6ae410d',1,'geo::Shape::name()'],['../classgeo_1_1Triangle.html#a748f5934f7208ba0fa51d05e1c98effc',1,'geo::Triangle::name()']]]
 ];

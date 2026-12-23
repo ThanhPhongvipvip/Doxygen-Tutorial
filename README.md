@@ -151,17 +151,3 @@ Mọi thẻ Doxygen đều có thể viết bằng `@` hoặc `\` với ý nghĩ
 | <code>\@example</code> | Đưa cả một tệp ví dụ hoàn chỉnh vào mục **Examples** của tài liệu. |
 | <code>\@dot</code> ... <code>\@enddot</code> | Nhúng trực tiếp mã ngôn ngữ Graphviz DOT trong comment để vẽ biểu đồ tùy biến. |
 
-### Mẫu comment hoàn chỉnh cho một hàm C++
-
-~~~cpp
-/**
- * @brief Tính diện tích hình tròn.
- * @details Sử dụng công thức \f$ A = \pi r^2 \f$ với hằng số @ref geo::math::PI.
- * @pre `radius > 0`
- * @param[in] radius Bán kính hình tròn.
- * @return Diện tích hình tròn (luôn dương).
- * @throws InvalidGeometryException Nếu `radius <= 0`.
- * @see perimeter()
- */
-double circleArea(double radius);
-~~~

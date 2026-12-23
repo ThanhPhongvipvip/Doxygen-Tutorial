@@ -1,9 +1,0 @@
-<map id="include/triangle.h" name="include/triangle.h">
-<area shape="rect" id="Node000001" title="Definition of the geo::Triangle class." alt="" coords="19,5,153,31"/>
-<area shape="rect" id="Node000002" href="$shape_8h.html" title="Abstract base class geo::Shape and mathematical constants." alt="" coords="49,79,123,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,31,89,65,83,65,83,31"/>
-<area shape="rect" id="Node000003" title=" " alt="" coords="5,152,68,177"/>
-<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="80,106,55,142,50,139,76,103"/>
-<area shape="rect" id="Node000004" title=" " alt="" coords="92,152,179,177"/>
-<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="96,103,122,139,117,142,92,106"/>
-</map>

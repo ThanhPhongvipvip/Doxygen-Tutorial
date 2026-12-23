@@ -1,7 +1,0 @@
-<map id="include/circle.h" name="include/circle.h">
-<area shape="rect" id="Node000001" title="Definition of the geo::Circle class." alt="" coords="64,5,184,31"/>
-<area shape="rect" id="Node000002" href="$circle_8cpp.html" title="Implementation of geo::Circle." alt="" coords="5,79,112,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,43,71,80,67,77,102,39"/>
-<area shape="rect" id="Node000003" href="$main_8cpp.html" title="Entry point demonstrating perimeter and area calculation for Circle, Rectangle, and Triangle." alt="" coords="137,79,242,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="146,39,181,77,177,80,142,43"/>
-</map>

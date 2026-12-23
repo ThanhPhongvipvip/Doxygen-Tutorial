@@ -1,7 +1,0 @@
-<map id="include/triangle.h" name="include/triangle.h">
-<area shape="rect" id="Node000001" title="Definition of the geo::Triangle class." alt="" coords="60,5,195,31"/>
-<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Entry point demonstrating perimeter and area calculation for Circle, Rectangle, and Triangle." alt="" coords="5,79,111,104"/>
-<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="108,43,71,80,67,77,105,39"/>
-<area shape="rect" id="Node000003" href="$triangle_8cpp.html" title="Implementation of geo::Triangle." alt="" coords="135,79,258,104"/>
-<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="150,39,187,77,184,80,146,43"/>
-</map>

@@ -1,0 +1,9 @@
+<map id="include/geo/core.h" name="include/geo/core.h">
+<area shape="rect" id="Node000001" title="Core foundations of the GeoCalc library: macros, constants, geometry types, and exceptions." alt="" coords="67,5,208,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,69,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="123,33,66,73,63,68,120,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="94,79,181,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="140,31,140,65,135,65,135,31"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="205,79,264,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="155,29,209,68,206,72,151,33"/>
+</map>

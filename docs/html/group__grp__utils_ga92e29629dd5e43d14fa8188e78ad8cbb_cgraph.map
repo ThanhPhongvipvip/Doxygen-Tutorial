@@ -1,0 +1,9 @@
+<map id="geo::utils::formatMetric" name="geo::utils::formatMetric">
+<area shape="rect" id="Node000001" title="Formats a floating&#45;point value along with a length or area unit symbol." alt="" coords="5,31,180,56"/>
+<area shape="rect" id="Node000002" href="$group__grp__utils.html#ga8e76d2da04f84664e1104f1c7a20aee6" title="Formats a floating&#45;point value as a string with the specified decimal precision." alt="" coords="230,5,405,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="180,31,216,27,217,32,181,36"/>
+<area shape="rect" id="Node000004" href="$group__grp__utils.html#ga846aa054e3d90444133ba5cfefd0f9b7" title="Returns the short symbol for a measurement unit." alt="" coords="228,55,407,80"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="181,50,215,54,214,59,180,55"/>
+<area shape="rect" id="Node000003" href="$group__grp__containers.html#gad446e8400dae3061609be62d388d572d" title="Type&#45;safe function template clamping a value to the range [minVal, maxVal]." alt="" coords="455,5,661,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="405,15,441,15,441,21,405,21"/>
+</map>

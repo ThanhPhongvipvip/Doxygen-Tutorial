@@ -1,0 +1,6 @@
+<map id="geo::shapes::Rectangle::scale" name="geo::shapes::Rectangle::scale">
+<area shape="rect" id="Node000001" title="Uniformly scales both width and height by factor." alt="" coords="207,29,380,69"/>
+<area shape="poly" id="edge1_Node000001_Node000001" title=" " alt="" coords="329,18,316,11,293,8,273,10,261,15,257,21,259,28,254,30,251,20,258,10,272,5,293,3,318,6,331,13"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Square.html#a5bdce885c52683d7a796be4ff9a15571" title="Overrides two&#45;axis scaling to preserve the square invariant." alt="" coords="5,29,159,69"/>
+<area shape="poly" id="edge2_Node000001_Node000002" title=" " alt="" coords="193,52,159,52,159,47,193,47"/>
+</map>

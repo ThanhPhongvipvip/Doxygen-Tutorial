@@ -1,0 +1,9 @@
+<map id="geo::RawMetricValue" name="geo::RawMetricValue">
+<area shape="rect" id="Node000001" title="Demonstrates a union storing the same raw measurement across multiple memory representations." alt="" coords="55,93,214,119"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,5,72,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="50,42,66,68,83,81,103,91,100,96,80,85,62,71,45,45"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="109,5,160,31"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="137,45,137,93,132,93,132,45"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="184,5,267,31"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="215,44,195,71,161,95,158,91,191,67,211,41"/>
+</map>

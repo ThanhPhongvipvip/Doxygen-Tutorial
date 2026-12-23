@@ -1,0 +1,7 @@
+<map id="geo::shapes::Triangle::Triangle" name="geo::shapes::Triangle::Triangle">
+<area shape="rect" id="Node000001" title="Constructs a triangle from three side lengths." alt="" coords="5,5,164,45"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Triangle.html#a5fbad7962c65027e78f74f02b759706c" title="Validates that three side lengths satisfy positivity and the triangle inequality." alt="" coords="212,5,371,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="164,23,198,23,198,28,164,28"/>
+<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1Shape.html#abf008eeab9c83a403422ae1f61af80a1" title="Validates that a geometric value is finite and strictly positive." alt="" coords="419,5,567,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="371,23,405,23,405,28,371,28"/>
+</map>

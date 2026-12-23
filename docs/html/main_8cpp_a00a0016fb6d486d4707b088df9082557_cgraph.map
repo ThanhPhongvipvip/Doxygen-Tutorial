@@ -1,0 +1,5 @@
+<map id="printExceptionDemo" name="printExceptionDemo">
+<area shape="rect" id="Node000001" title="Demonstrates catching InvalidGeometryException on invalid triangle dimensions." alt="" coords="5,13,160,38"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1InvalidGeometryException.html#a45e9380f96e22e696872e8408caad6d8" title="Retrieves the error code associated with this exception." alt="" coords="208,5,435,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="161,23,194,23,194,28,161,28"/>
+</map>

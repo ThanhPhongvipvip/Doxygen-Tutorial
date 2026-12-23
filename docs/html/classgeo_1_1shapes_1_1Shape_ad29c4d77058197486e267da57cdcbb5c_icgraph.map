@@ -1,0 +1,15 @@
+<map id="geo::shapes::Shape::perimeter" name="geo::shapes::Shape::perimeter">
+<area shape="rect" id="Node000001" title="Computes the perimeter of the 2D shape." alt="" coords="489,133,637,173"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Shape.html#a0f843eb5f2df445393b886065d6a097d" title="Formats a standardized shape summary string with optional shape&#45;specific details." alt="" coords="260,101,408,141"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="475,144,408,134,409,129,476,138"/>
+<area shape="rect" id="Node000007" href="$classgeo_1_1utils_1_1GeometryInspector.html#a0c1bb65bcf819cda6bc28d428229c492" title="Reads the protected metadata_ field of Shape directly to build a detailed report." alt="" coords="227,165,441,205"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="476,168,442,173,441,168,475,163"/>
+<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1Circle.html#a232123bc4685bb85cb7b3d5713f09b46" title="Formats a detailed string including radius, center, perimeter, and area." alt="" coords="19,5,165,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="272,98,178,60,147,48,149,43,180,55,274,94"/>
+<area shape="rect" id="Node000004" href="$classgeo_1_1shapes_1_1Rectangle.html#a89c04923898db8b272c284795b978490" title="Formats a detailed string including width, height, perimeter, and area." alt="" coords="5,69,179,109"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="246,112,179,103,179,98,247,107"/>
+<area shape="rect" id="Node000005" href="$classgeo_1_1shapes_1_1Shape.html#ad8e73660edf53c85240d2a11e01515e7" title="Default implementation formatting ID, name, perimeter, and area." alt="" coords="18,133,166,173"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="246,136,167,146,166,141,246,130"/>
+<area shape="rect" id="Node000006" href="$classgeo_1_1shapes_1_1Triangle.html#ab39180caf4271e3f4a47885a057b387d" title="Formats a detailed string including the 3 sides, triangle kind, perimeter, and area." alt="" coords="13,197,171,237"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="248,147,228,156,204,171,180,188,153,200,151,195,177,183,201,167,225,151,246,142"/>
+</map>

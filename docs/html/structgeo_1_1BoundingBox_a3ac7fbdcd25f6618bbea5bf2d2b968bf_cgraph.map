@@ -1,0 +1,7 @@
+<map id="geo::BoundingBox::area" name="geo::BoundingBox::area">
+<area shape="rect" id="Node000001" title="Computes the area of the bounding rectangle." alt="" coords="5,31,183,56"/>
+<area shape="rect" id="Node000002" href="$structgeo_1_1BoundingBox.html#ac7566bfdeb04bec1d7c354b424e5bea5" title="Gets the height of the bounding box." alt="" coords="231,5,420,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,31,217,27,217,32,183,36"/>
+<area shape="rect" id="Node000003" href="$structgeo_1_1BoundingBox.html#aadf3700144a3af8394c40c8d215f2a12" title="Gets the width of the bounding box." alt="" coords="233,55,417,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="183,50,220,54,219,59,183,55"/>
+</map>

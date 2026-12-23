@@ -1,0 +1,5 @@
+<map id="geo::shapes::Rectangle::type" name="geo::shapes::Rectangle::type">
+<area shape="rect" id="Node000001" title="Returns geo::ShapeType::Rectangle as the shape type." alt="" coords="227,5,400,45"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Rectangle.html#a89c04923898db8b272c284795b978490" title="Formats a detailed string including width, height, perimeter, and area." alt="" coords="5,5,179,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="213,28,179,28,179,23,213,23"/>
+</map>

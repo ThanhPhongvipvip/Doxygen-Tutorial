@@ -1,0 +1,25 @@
+var searchData=
+[
+  ['g_5fdefaultprecision_0',['g_defaultPrecision',['../group__grp__core.html#gade1c44dda42fe6e1365e83a20d22acbf',1,'geo']]],
+  ['geo_1',['geo',['../namespacegeo.html',1,'']]],
+  ['geo_3a_3aanonymous_5fnamespace_7bcore_2ecpp_7d_2',['anonymous_namespace{core.cpp}',['../namespacegeo_1_1anonymous__namespace_02core_8cpp_03.html',1,'geo']]],
+  ['geo_3a_3acontainers_3',['containers',['../namespacegeo_1_1containers.html',1,'geo']]],
+  ['geo_3a_3amath_4',['math',['../namespacegeo_1_1math.html',1,'geo']]],
+  ['geo_3a_3ashapes_5',['shapes',['../namespacegeo_1_1shapes.html',1,'geo']]],
+  ['geo_3a_3autils_6',['utils',['../namespacegeo_1_1utils.html',1,'geo']]],
+  ['geo_3a_3autils_3a_3aanonymous_5fnamespace_7butils_2ecpp_7d_7',['anonymous_namespace{utils.cpp}',['../namespacegeo_1_1utils_1_1anonymous__namespace_02utils_8cpp_03.html',1,'geo::utils']]],
+  ['geo_3a_3autils_3a_3ageometryinspector_8',['GeometryInspector',['../classgeo_1_1shapes_1_1Shape.html#aa5835630e19e76cc4ebc861b5f2cb910',1,'geo::shapes::Shape']]],
+  ['geo_5fclamp_9',['GEO_CLAMP',['../group__grp__core.html#ga84af4079086014eb82a0a085bdebaba9',1,'core.h']]],
+  ['geo_5fcore_5fh_10',['GEO_CORE_H',['../group__grp__core.html#ga57d0c568b36064eeb57024493bd43f94',1,'core.h']]],
+  ['geo_5fdeg_5fto_5frad_11',['GEO_DEG_TO_RAD',['../group__grp__core.html#gafb8e7bc99aaf3fe16ee27dcf1ecc54e0',1,'core.h']]],
+  ['geo_5ferr_5finvalid_5fdimension_12',['GEO_ERR_INVALID_DIMENSION',['../group__grp__core.html#gga8d347b372dfa0e2e0801483453b0ff0ea66cdc3c70ae441da87d4b96fc4e8b0cb',1,'geo']]],
+  ['geo_5ferr_5ftriangle_5finequality_13',['GEO_ERR_TRIANGLE_INEQUALITY',['../group__grp__core.html#gga8d347b372dfa0e2e0801483453b0ff0eaf5807f8254c6cb793e2a14c6bea3135b',1,'geo']]],
+  ['geo_5fok_14',['GEO_OK',['../group__grp__core.html#gga8d347b372dfa0e2e0801483453b0ff0ea4e4a1154967a5168fbfacba8995e34ee',1,'geo']]],
+  ['geo_5fversion_5fmajor_15',['GEO_VERSION_MAJOR',['../group__grp__core.html#ga1e10f793a02ccefd9b70708b49cf3c38',1,'core.h']]],
+  ['geo_5fversion_5fminor_16',['GEO_VERSION_MINOR',['../group__grp__core.html#ga9e9c8ea21526bca4839a90e0061378c3',1,'core.h']]],
+  ['geo_5fversion_5fpatch_17',['GEO_VERSION_PATCH',['../group__grp__core.html#ga7715e896d839ea950bff8410861f71ad',1,'core.h']]],
+  ['geo_5fversion_5fstring_18',['GEO_VERSION_STRING',['../group__grp__core.html#ga7a805164fb07b4ddd06dcb5835d8df26',1,'core.h']]],
+  ['geometry_20class_20hierarchy_19',['Shapes — 2D Geometry Class Hierarchy',['../group__grp__shapes.html',1,'']]],
+  ['geometryinspector_20',['GeometryInspector',['../classgeo_1_1utils_1_1GeometryInspector.html',1,'geo::utils']]],
+  ['graphviz_21',['2. Cài đặt Doxygen và Graphviz',['../index.html#autotoc_md2',1,'']]]
+];

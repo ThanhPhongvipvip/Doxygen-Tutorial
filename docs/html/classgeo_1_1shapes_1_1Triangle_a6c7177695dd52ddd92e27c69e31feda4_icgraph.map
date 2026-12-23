@@ -1,0 +1,5 @@
+<map id="geo::shapes::Triangle::isRightAngled" name="geo::shapes::Triangle::isRightAngled">
+<area shape="rect" id="Node000001" title="Checks whether the triangle is right&#45;angled according to the Pythagorean theorem." alt="" coords="212,5,371,45"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Triangle.html#ab39180caf4271e3f4a47885a057b387d" title="Formats a detailed string including the 3 sides, triangle kind, perimeter, and area." alt="" coords="5,5,164,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="198,28,164,28,164,23,198,23"/>
+</map>

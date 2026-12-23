@@ -1,0 +1,18 @@
+<map id="geo::shapes::Triangle::toString" name="geo::shapes::Triangle::toString">
+<area shape="rect" id="Node000001" title="Formats a detailed string including the 3 sides, triangle kind, perimeter, and area." alt="" coords="5,188,164,228"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Shape.html#a0f843eb5f2df445393b886065d6a097d" title="Formats a standardized shape summary string with optional shape&#45;specific details." alt="" coords="223,72,371,112"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,185,211,130,238,116,240,121,213,134,119,190"/>
+<area shape="rect" id="Node000005" href="$classgeo_1_1shapes_1_1Shape.html#a15176ea0ad3b529d5c6c4e118d83dec2" title="Returns geo::g_defaultPrecision clamped to the safe range [0, 12]." alt="" coords="429,133,577,173"/>
+<area shape="poly" id="edge7_Node000001_Node000005" title=" " alt="" coords="156,185,212,173,317,160,415,154,416,159,318,166,212,179,157,191"/>
+<area shape="rect" id="Node000006" href="$classgeo_1_1shapes_1_1Triangle.html#a6c7177695dd52ddd92e27c69e31feda4" title="Checks whether the triangle is right&#45;angled according to the Pythagorean theorem." alt="" coords="217,188,376,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="165,205,204,205,204,211,165,211"/>
+<area shape="rect" id="Node000007" href="$classgeo_1_1shapes_1_1Triangle.html#abf5c4526f4fcc02a832d4c5c3eb99022" title="Classifies the triangle as equilateral, isosceles, or scalene." alt="" coords="217,252,376,292"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="152,226,218,245,216,251,151,231"/>
+<area shape="rect" id="Node000008" href="$group__grp__utils.html#ga7715c5e9a8d428c034e14ff228540b2d" title="Converts a geo::shapes::TriangleKind value into a Vietnamese descriptive string." alt="" coords="212,316,381,356"/>
+<area shape="poly" id="edge8_Node000001_Node000008" title=" " alt="" coords="110,226,156,264,213,302,225,308,223,313,211,306,153,268,107,230"/>
+<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1Shape.html#a539f5b1c61f5e586dd7dd6131a42d3f9" title="Computes the area of the 2D shape." alt="" coords="429,5,577,45"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="358,69,427,47,428,52,360,75"/>
+<area shape="rect" id="Node000004" href="$classgeo_1_1shapes_1_1Shape.html#ad29c4d77058197486e267da57cdcbb5c" title="Computes the perimeter of the 2D shape." alt="" coords="429,69,577,109"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="371,88,416,88,416,93,371,94"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="366,110,423,127,422,132,364,115"/>
+</map>

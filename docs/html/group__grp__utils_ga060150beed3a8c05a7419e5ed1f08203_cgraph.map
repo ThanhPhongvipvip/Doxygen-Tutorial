@@ -1,0 +1,5 @@
+<map id="geo::utils::normalizeScalar" name="geo::utils::normalizeScalar">
+<area shape="rect" id="Node000001" title="Normalizes a floating&#45;point variable in place into the interval [minVal, maxVal]." alt="" coords="5,5,200,31"/>
+<area shape="rect" id="Node000002" href="$group__grp__containers.html#gad446e8400dae3061609be62d388d572d" title="Type&#45;safe function template clamping a value to the range [minVal, maxVal]." alt="" coords="248,5,455,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="200,15,234,15,234,21,200,21"/>
+</map>

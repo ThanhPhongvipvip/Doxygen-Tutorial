@@ -1,0 +1,54 @@
+<map id="src/main.cpp" name="src/main.cpp">
+<area shape="rect" id="Node000001" title="Main application (geo_app) demonstrating all features of the GeoCalc library." alt="" coords="447,5,552,31"/>
+<area shape="rect" id="Node000002" href="$collection_8h.html" title="Declarations of template classes and functions for managing shape collections." alt="" coords="646,79,771,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="534,28,662,72,661,77,532,33"/>
+<area shape="rect" id="Node000004" href="$core_8h.html" title="Core foundations of the GeoCalc library: macros, constants, geometry types, and exceptions." alt="" coords="117,299,207,324"/>
+<area shape="poly" id="edge17_Node000001_Node000004" title=" " alt="" coords="446,25,201,44,85,60,46,70,25,81,11,107,10,135,19,164,37,193,60,221,87,247,136,288,133,292,83,251,56,225,33,196,14,166,4,136,6,105,21,77,44,65,84,55,201,38,446,19"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="755,299,833,324"/>
+<area shape="poly" id="edge32_Node000001_Node000008" title=" " alt="" coords="553,23,660,39,788,66,850,83,905,102,948,125,976,150,986,175,983,198,970,219,950,239,897,272,842,296,840,291,894,267,947,235,966,216,978,196,981,175,972,154,945,129,903,107,848,88,787,71,659,44,552,28"/>
+<area shape="rect" id="Node000013" title=" " alt="" coords="567,152,629,177"/>
+<area shape="poly" id="edge33_Node000001_Node000013" title=" " alt="" coords="515,29,537,50,559,77,577,108,591,138,586,140,573,111,554,80,533,54,511,33"/>
+<area shape="rect" id="Node000014" href="$circle_8h.html" title="Definition of the circle class geo::shapes::Circle." alt="" coords="35,79,182,104"/>
+<area shape="poly" id="edge18_Node000001_Node000014" title=" " alt="" coords="447,31,185,79,184,74,446,26"/>
+<area shape="rect" id="Node000015" href="$rectangle_8h.html" title="Definitions of the rectangle class geo::shapes::Rectangle and square class geo::shapes::Square." alt="" coords="257,79,430,104"/>
+<area shape="poly" id="edge20_Node000001_Node000015" title=" " alt="" coords="475,33,382,75,380,70,473,28"/>
+<area shape="rect" id="Node000016" href="$triangle_8h.html" title="Definitions of the triangle class geo::shapes::Triangle and classification geo::shapes::TriangleKind." alt="" coords="117,152,279,177"/>
+<area shape="poly" id="edge22_Node000001_Node000016" title=" " alt="" coords="447,22,400,26,347,36,294,53,246,81,223,108,208,139,203,137,218,105,243,77,292,49,346,31,399,21,446,17"/>
+<area shape="rect" id="Node000018" href="$utils_8h.html" title="Utility functions for unit conversion, string formatting, callbacks, and internal inspection." alt="" coords="454,79,545,104"/>
+<area shape="poly" id="edge25_Node000001_Node000018" title=" " alt="" coords="502,31,502,65,497,65,497,31"/>
+<area shape="rect" id="Node000019" title=" " alt="" coords="1037,79,1117,104"/>
+<area shape="poly" id="edge31_Node000001_Node000019" title=" " alt="" coords="552,21,757,42,1018,76,1023,77,1023,82,1018,81,756,47,552,27"/>
+<area shape="rect" id="Node000003" href="$shape_8h.html" title="Definitions of the geo::shapes::IPrintable interface and the abstract base class geo::shapes::Shape." alt="" coords="229,225,380,251"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="705,106,682,143,665,163,643,180,599,197,535,211,394,231,393,226,534,206,597,192,641,175,661,159,678,139,701,103"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="487,372,573,397"/>
+<area shape="poly" id="edge14_Node000002_Node000006" title=" " alt="" coords="707,105,695,139,676,179,644,232,610,284,550,363,546,359,605,280,640,229,672,176,690,137,702,104"/>
+<area shape="poly" id="edge13_Node000002_Node000008" title=" " alt="" coords="717,103,739,151,788,285,783,286,734,153,712,105"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="807,152,877,177"/>
+<area shape="poly" id="edge11_Node000002_Node000010" title=" " alt="" coords="731,102,809,143,807,148,729,106"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="456,152,543,177"/>
+<area shape="poly" id="edge12_Node000002_Node000011" title=" " alt="" coords="676,107,547,150,545,145,674,101"/>
+<area shape="rect" id="Node000012" title=" " alt="" coords="901,152,961,177"/>
+<area shape="poly" id="edge15_Node000002_Node000012" title=" " alt="" coords="745,101,889,147,887,152,744,107"/>
+<area shape="poly" id="edge16_Node000002_Node000013" title=" " alt="" coords="692,106,629,147,626,142,689,102"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="283,253,199,295,196,290,281,248"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="87,372,151,397"/>
+<area shape="poly" id="edge7_Node000003_Node000005" title=" " alt="" coords="237,253,158,273,126,286,107,300,101,313,100,328,109,358,104,360,95,329,96,312,103,297,123,281,156,268,235,248"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="215,372,274,397"/>
+<area shape="poly" id="edge9_Node000003_Node000007" title=" " alt="" coords="300,252,274,300,254,359,249,357,269,298,295,250"/>
+<area shape="poly" id="edge8_Node000003_Node000008" title=" " alt="" coords="380,248,742,300,741,305,380,253"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="283,299,380,324"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="312,250,325,285,320,287,307,252"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="157,326,135,362,131,359,153,323"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="208,319,473,370,472,375,207,324"/>
+<area shape="poly" id="edge6_Node000004_Node000007" title=" " alt="" coords="177,322,222,361,219,365,174,326"/>
+<area shape="poly" id="edge19_Node000014_Node000003" title=" " alt="" coords="106,105,98,140,99,159,107,176,124,189,152,201,223,220,222,225,150,206,121,194,103,179,94,160,93,139,101,104"/>
+<area shape="poly" id="edge21_Node000015_Node000003" title=" " alt="" coords="343,105,314,213,309,211,338,104"/>
+<area shape="poly" id="edge23_Node000016_Node000003" title=" " alt="" coords="217,175,277,215,274,220,214,180"/>
+<area shape="rect" id="Node000017" title=" " alt="" coords="130,225,205,251"/>
+<area shape="poly" id="edge24_Node000016_Node000017" title=" " alt="" coords="195,179,180,214,175,212,190,177"/>
+<area shape="poly" id="edge26_Node000018_Node000003" title=" " alt="" coords="479,106,401,154,328,217,324,213,398,150,476,102"/>
+<area shape="poly" id="edge29_Node000018_Node000007" title=" " alt="" coords="488,106,467,127,447,153,436,178,430,200,427,242,421,283,411,304,395,326,371,346,344,361,289,379,287,374,341,356,368,342,391,322,406,301,415,281,421,242,425,199,431,176,442,151,463,123,484,102"/>
+<area shape="poly" id="edge28_Node000018_Node000011" title=" " alt="" coords="502,104,502,138,497,138,497,104"/>
+<area shape="poly" id="edge30_Node000018_Node000013" title=" " alt="" coords="517,102,572,142,569,146,514,106"/>
+<area shape="poly" id="edge27_Node000018_Node000016" title=" " alt="" coords="454,106,261,151,259,146,453,101"/>
+</map>

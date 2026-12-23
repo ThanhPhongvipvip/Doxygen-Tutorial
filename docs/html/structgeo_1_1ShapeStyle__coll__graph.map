@@ -1,0 +1,9 @@
+<map id="geo::ShapeStyle" name="geo::ShapeStyle">
+<area shape="rect" id="Node000001" title="Graphical rendering attributes of a shape, demonstrating C++ bitfields." alt="" coords="49,227,176,252"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,95,108,120"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="55,134,55,168,58,185,64,201,75,214,89,224,86,229,71,218,60,204,53,187,49,168,50,134"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="132,95,219,120"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="171,134,160,168,143,204,126,228,121,225,138,201,155,166,166,132"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="106,5,245,45"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="178,59,178,94,173,94,173,59"/>
+</map>

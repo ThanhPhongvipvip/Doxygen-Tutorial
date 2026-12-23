@@ -1,0 +1,5 @@
+<map id="geo::utils::shapeTypeToString" name="geo::utils::shapeTypeToString">
+<area shape="rect" id="Node000001" title="Converts a geo::ShapeType value into a Vietnamese descriptive string." alt="" coords="268,13,479,38"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1utils_1_1GeometryInspector.html#a0c1bb65bcf819cda6bc28d428229c492" title="Reads the protected metadata_ field of Shape directly to build a detailed report." alt="" coords="5,5,220,45"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="254,28,220,28,220,23,254,23"/>
+</map>

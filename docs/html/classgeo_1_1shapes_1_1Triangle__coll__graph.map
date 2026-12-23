@@ -1,0 +1,26 @@
+<map id="geo::shapes::Triangle" name="geo::shapes::Triangle">
+<area shape="rect" id="Node000001" title="Represents a triangle in the 2D plane defined by 3 side lengths or 3 vertices." alt="" coords="305,549,463,575"/>
+<area shape="rect" id="Node000002" href="$classgeo_1_1shapes_1_1Shape.html" title="Abstract base class representing a 2D geometric shape with perimeter and area." alt="" coords="178,425,326,450"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="277,458,373,547,370,551,273,462"/>
+<area shape="rect" id="Node000003" href="$classgeo_1_1shapes_1_1IPrintable.html" title="Pure virtual interface for any object that can be formatted as a string." alt="" coords="5,322,176,347"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="122,352,235,422,232,427,119,357"/>
+<area shape="rect" id="Node000004" href="$structgeo_1_1shapes_1_1Shape_1_1Metadata.html" title="Nested struct storing identification and rendering metadata for a shape." alt="" coords="251,315,399,355"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="306,367,263,426,259,423,301,364"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="249,95,351,120"/>
+<area shape="poly" id="edge11_Node000002_Node000005" title=" " alt="" coords="291,133,274,175,256,229,244,291,241,355,252,424,247,425,236,355,238,290,251,228,269,173,286,131"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="304,133,315,252,324,314,319,315,309,252,299,134"/>
+<area shape="rect" id="Node000008" href="$structgeo_1_1ShapeStyle.html" title="Graphical rendering attributes of a shape, demonstrating C++ bitfields." alt="" coords="342,227,469,252"/>
+<area shape="poly" id="edge8_Node000008_Node000005" title=" " alt="" coords="314,131,320,143,331,174,336,187,346,201,361,214,378,224,376,229,358,218,342,204,331,190,326,176,315,145,309,134"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="443,95,530,120"/>
+<area shape="poly" id="edge5_Node000004_Node000006" title=" " alt="" coords="499,133,501,143,506,176,507,202,501,227,483,254,463,275,438,292,388,317,385,312,436,287,459,270,479,250,496,225,502,202,501,176,496,145,494,134"/>
+<area shape="poly" id="edge9_Node000008_Node000006" title=" " alt="" coords="472,133,464,145,430,204,415,228,411,225,426,201,459,143,468,130"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="417,5,556,45"/>
+<area shape="poly" id="edge6_Node000006_Node000007" title=" " alt="" coords="489,59,489,94,484,94,484,59"/>
+<area shape="poly" id="edge7_Node000004_Node000008" title=" " alt="" coords="389,264,344,316,340,313,385,261"/>
+<area shape="rect" id="Node000009" title=" " alt="" coords="423,322,502,347"/>
+<area shape="poly" id="edge10_Node000002_Node000009" title=" " alt="" coords="437,358,375,396,293,427,291,422,372,391,435,353"/>
+<area shape="rect" id="Node000010" title=" " alt="" coords="351,425,417,450"/>
+<area shape="poly" id="edge12_Node000001_Node000010" title=" " alt="" coords="387,464,387,549,381,549,381,464"/>
+<area shape="rect" id="Node000011" title=" " alt="" coords="441,417,609,457"/>
+<area shape="poly" id="edge13_Node000001_Node000011" title=" " alt="" coords="495,469,399,551,396,547,491,465"/>
+</map>

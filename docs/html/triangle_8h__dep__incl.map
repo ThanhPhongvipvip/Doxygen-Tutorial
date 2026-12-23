@@ -1,0 +1,13 @@
+<map id="include/geo/shapes/triangle.h" name="include/geo/shapes/triangle.h">
+<area shape="rect" id="Node000001" title="Definitions of the triangle class geo::shapes::Triangle and classification geo::shapes::TriangleKind." alt="" coords="111,5,258,45"/>
+<area shape="rect" id="Node000002" href="$utils_8h.html" title="Utility functions for unit conversion, string formatting, callbacks, and internal inspection." alt="" coords="114,93,255,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="187,59,187,93,182,93,182,59"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html" title="Main application (geo_app) demonstrating all features of the GeoCalc library." alt="" coords="5,167,111,192"/>
+<area shape="poly" id="edge5_Node000001_Node000003" title=" " alt="" coords="147,55,104,95,80,133,65,167,60,165,75,131,100,92,143,51"/>
+<area shape="rect" id="Node000004" href="$triangle_8cpp.html" title="Implementation of the triangle class geo::shapes::Triangle." alt="" coords="259,167,431,192"/>
+<area shape="poly" id="edge6_Node000001_Node000004" title=" " alt="" coords="223,52,269,91,337,165,333,168,265,95,219,56"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="154,128,80,169,77,164,151,123"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="224,122,320,164,317,169,222,127"/>
+<area shape="rect" id="Node000005" href="$utils_8cpp.html" title="Implementations of unit conversion utilities, string formatters, and geo::utils::GeometryInspector." alt="" coords="135,167,235,192"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="187,132,187,167,182,167,182,132"/>
+</map>

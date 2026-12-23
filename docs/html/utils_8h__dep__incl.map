@@ -1,0 +1,9 @@
+<map id="include/geo/utils.h" name="include/geo/utils.h">
+<area shape="rect" id="Node000001" title="Utility functions for unit conversion, string formatting, callbacks, and internal inspection." alt="" coords="150,5,291,31"/>
+<area shape="rect" id="Node000002" href="$main_8cpp.html" title="Main application (geo_app) demonstrating all features of the GeoCalc library." alt="" coords="5,79,111,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="183,39,86,81,84,76,181,34"/>
+<area shape="rect" id="Node000003" href="$triangle_8cpp.html" title="Implementation of the triangle class geo::shapes::Triangle." alt="" coords="135,79,307,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="223,44,223,79,218,79,218,44"/>
+<area shape="rect" id="Node000004" href="$utils_8cpp.html" title="Implementations of unit conversion utilities, string formatters, and geo::utils::GeometryInspector." alt="" coords="331,79,431,104"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="260,34,356,76,353,81,258,39"/>
+</map>
